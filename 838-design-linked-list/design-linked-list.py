@@ -30,7 +30,7 @@ class MyLinkedList:
             return
 
         curr = self.head
-        for _ in range(index):
+        for i in range(index):
             curr = curr.next
 
         curr.next = Node(val, curr.next)
@@ -41,7 +41,7 @@ class MyLinkedList:
             return
 
         curr = self.head
-        for _ in range(index):
+        for i in range(index):
             curr = curr.next
 
         curr.next = curr.next.next
