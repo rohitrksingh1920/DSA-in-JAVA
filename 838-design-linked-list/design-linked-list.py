@@ -13,7 +13,7 @@ class MyLinkedList:
             return -1
 
         curr = self.head.next
-        for _ in range(index):
+        for i in range(index):
             curr = curr.next
         return curr.val
 
