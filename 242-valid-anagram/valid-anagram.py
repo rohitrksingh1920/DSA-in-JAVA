@@ -4,14 +4,4 @@ class Solution:
         if len(s) != len(t):
             return False
 
-        freq = [0] * 26
-
-        for i in range(len(s)):
-            freq[ord(s[i]) - ord('a')] += 1
-            freq[ord(t[i]) - ord('a')] -= 1
-
-        for count in freq:
-            if count != 0:
-                return False
-
-        return True
+        return sorted(s) == sorted(t)
