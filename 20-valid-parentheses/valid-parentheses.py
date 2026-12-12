@@ -1,16 +1,11 @@
 class Solution:
     def isValid(self, s: str) -> bool:
-        if len(s) % 2 != 0:
-            return False
-
         stack = []
-        pairs = {')': '(', ']': '[', '}': '{'}
-
+        d = {')': '(', '}': '{', ']': '['}
         for ch in s:
-            if ch in pairs:
-                if not stack or stack.pop() != pairs[ch]:
+            if ch in d:
+                if not stack or stack.pop() != d[ch]:
                     return False
             else:
                 stack.append(ch)
-
         return not stack
