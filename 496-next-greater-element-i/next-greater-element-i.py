@@ -1,12 +1,9 @@
 class Solution:
-    def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
+    def nextGreaterElement(self, nums1, nums2):
         stack = []
-        mp = {}
-
-        for num in nums2:
-            while stack and stack[-1] < num:
-                mp[stack.pop()] = num
-
-            stack.append(num)
-
-        return [mp.get(num, -1) for num in nums1]
+        d = {}
+        for x in nums2:
+            while stack and stack[-1] < x:
+                d[stack.pop()] = x
+            stack.append(x)
+        return [d.get(x, -1) for x in nums1]
