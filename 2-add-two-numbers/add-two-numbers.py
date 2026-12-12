@@ -3,8 +3,9 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
+
 class Solution:
-    def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
+    def addTwoNumbers(self, l1, l2):
         dummy = ListNode()
         curr = dummy
         carry = 0
@@ -17,9 +18,10 @@ class Solution:
             if l2:
                 total += l2.val
                 l2 = l2.next
-
+            
             carry = total // 10
             digit = total % 10
+
             curr.next = ListNode(digit)
             curr = curr.next
 
