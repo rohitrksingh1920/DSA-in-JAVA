@@ -4,29 +4,27 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:
+    def rotateRight(self, head: ListNode | None, k: int) -> ListNode | None:
         if not head or not head.next or k == 0:
             return head
 
-        length = 1
-        end = head
+        curr = head
+        n = 1
 
-        while end.next:
-            end = end.next
-            length += 1
+        while curr.next:
+            curr = curr.next
+            n += 1
 
-        end.next = head
+        k %= n
+        if k == 0:
+            return head
 
-        k = k % length
+        curr.next = head
 
-        stepToNewEnd = length - k - 1
+        for _ in range(n - k):
+            curr = curr.next
 
-        newEnd = head
+        new_head = curr.next
+        curr.next = None
 
-        for i in range(stepToNewEnd):
-            newEnd = newEnd.next
-
-        newHead = newEnd.next
-        newEnd.next = None
-
-        return newHead 
+        return new_head
