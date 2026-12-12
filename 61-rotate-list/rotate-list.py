@@ -22,7 +22,6 @@ class Solution:
             return head
 
         curr.next = head
-
         for i in range(n - k):
             curr = curr.next
 
