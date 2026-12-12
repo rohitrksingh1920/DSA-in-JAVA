@@ -17,7 +17,8 @@ class Solution:
                 total += l2.val
                 l2 = l2.next
 
-            carry, digit = divmod(total, 10)
+            carry = total // 10
+            digit = total % 10
             curr.next = ListNode(digit)
             curr = curr.next
 
