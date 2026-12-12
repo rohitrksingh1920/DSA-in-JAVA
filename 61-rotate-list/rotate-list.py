@@ -4,7 +4,7 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def rotateRight(self, head: ListNode | None, k: int) -> ListNode | None:
+    def rotateRight(self, head, k):
         if not head or not head.next or k == 0:
             return head
 
@@ -21,10 +21,10 @@ class Solution:
 
         curr.next = head
 
-        for _ in range(n - k):
+        for i in range(n - k):
             curr = curr.next
 
-        new_head = curr.next
+        newHead = curr.next
         curr.next = None
 
-        return new_head
+        return newHead
