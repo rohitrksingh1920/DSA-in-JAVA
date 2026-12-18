@@ -1,34 +1,14 @@
 class Solution:
-    def pivotIndex(self, nums: List[int]) -> int:
-
-        n = len(nums)
-
+    def pivotIndex(self, nums: list[int]) -> int:
         total = sum(nums)
-        left = 0
+        leftSum = 0
 
-        for i in range(n):
-            right = total - left - nums[i]
-            if left == right:
+        for i in range(len(nums)):
+            rightSum = total - leftSum - nums[i]
+
+            if leftSum == rightSum:
                 return i
 
-            else:
-                left += nums[i]
+            leftSum += nums[i]
 
         return -1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
