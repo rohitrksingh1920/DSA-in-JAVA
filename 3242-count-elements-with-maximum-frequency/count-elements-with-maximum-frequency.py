@@ -5,6 +5,7 @@ class Solution:
         for val in nums:
             if val in freq:
                 freq[val] += 1
+
             else:
                 freq[val] = 1
 
@@ -16,5 +17,3 @@ class Solution:
                 ans += val
 
         return ans
-
-
