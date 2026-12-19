@@ -8,7 +8,7 @@ class Solution:
         for i in range(1, n):
             temp = max(nums[i], nums[i] * currMin, nums[i] * currMax)
             currMin = min(nums[i], nums[i] * currMin, nums[i] * currMax)
-            
+
             currMax = temp
 
             maxPro = max(maxPro, currMax)
