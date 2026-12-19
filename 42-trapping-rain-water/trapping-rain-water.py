@@ -1,9 +1,7 @@
 class Solution:
-    def trap(self, height: List[int]) -> int:
-
+    def trap(self, height: list[int]) -> int:
         left = 0
         right = len(height) - 1
-
         leftMax = 0
         rightMax = 0
         water = 0
@@ -14,6 +12,7 @@ class Solution:
                     leftMax = height[left]
                 else:
                     water += leftMax - height[left]
+
                 left += 1
 
             else:
@@ -21,6 +20,7 @@ class Solution:
                     rightMax = height[right]
                 else:
                     water += rightMax - height[right]
+
                 right -= 1
 
         return water
