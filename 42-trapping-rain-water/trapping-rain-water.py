@@ -1,7 +1,8 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
+        n = len(height)
         left = 0
-        right = len(height) - 1
+        right = n - 1
         leftMax = 0
         rightMax = 0
         water = 0
