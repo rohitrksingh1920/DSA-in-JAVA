@@ -1,5 +1,5 @@
 class Solution:
-    def maxFrequencyElements(self, nums: List[int]) -> int:
+    def maxFrequencyElements(self, nums):
         freq = {}
 
         for val in nums:
@@ -10,6 +10,7 @@ class Solution:
                 freq[val] = 1
 
         maxFreq = max(freq.values())
+
         ans = 0
 
         for val in freq.values():
