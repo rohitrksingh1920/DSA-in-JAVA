@@ -1,8 +1,9 @@
+
 class Solution:
-    def twoSum(self, nums: list[int], target: int) -> list[int]:
-        n = len(nums)
+    def twoSum(self, nums, target):
         freq = {}
-        for i in range(n):
+
+        for i in range(len(nums)):
             needed = target - nums[i]
 
             if needed in freq:
