@@ -6,6 +6,7 @@ class Solution:
             while s and x < 0 < s[-1]:
                 if s[-1] < -x:
                     s.pop()
+
                 elif s[-1] == -x:
                     s.pop()
                     break
@@ -17,3 +18,5 @@ class Solution:
                 s.append(x)
 
         return s
+
+        
