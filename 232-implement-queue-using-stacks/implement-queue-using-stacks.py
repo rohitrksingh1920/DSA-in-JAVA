@@ -14,7 +14,7 @@ class MyQueue:
         if not self.s2:
             while self.s1:
                 self.s2.append(self.s1.pop())
-            
+
         return self.s2[-1]
 
     def empty(self):
