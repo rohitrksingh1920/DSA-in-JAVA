@@ -1,6 +1,5 @@
 class Solution:
     def trafficSignal(self, timer: int) -> str:
-        d = {0 : 'Green', 30 : 'Orange'}
 
         if timer == 0:
             return 'Green'
