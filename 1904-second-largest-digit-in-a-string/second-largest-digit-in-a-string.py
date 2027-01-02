@@ -8,5 +8,6 @@ class Solution:
 
         if len(d) < 2:
             return -1
+
         d = sorted(d, reverse=True)
         return d[1]
